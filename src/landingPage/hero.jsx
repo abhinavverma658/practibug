@@ -11,7 +11,7 @@ const Hero = () => {
                 </p>
             </div>
             <h1 className="text-center text-2xl sm:text-5xl font-bold text-white leading-10 sm:leading-15 ">
-                Master The Art of Debbugging with Practibug.
+                Master The Art of Debugging with Practibug.
                 <br/> 
                 <span className="text-primary">Launching Soon!</span>
             </h1>
