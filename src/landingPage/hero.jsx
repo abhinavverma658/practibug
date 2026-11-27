@@ -15,7 +15,7 @@ const Hero = () => {
                 <br/> 
                 <span className="text-primary">Launching Soon!</span>
             </h1>
-            <div className="mt-6 flex flex-col sm:flex-row gap-4 p-6 border border-gray-600 rounded-xl bg-[#111111]">
+            <div className="w-full md:w-[470px] mt-6 flex flex-col sm:flex-row gap-4 p-6 border border-gray-600 rounded-xl bg-[#111111]">
                 <form id="notifyForm" className="flex flex-col sm:flex-row gap-4 w-full items-center justify-center">
                     <input id="notifyEmail" type="email" placeholder="engineer@company.com" className="bg-[#111111] text-white placeholder:text-[#7D7298] border border-[#8b5cf6] rounded-xl py-2 px-6 focus:outline-none focus:ring-2 focus:ring-primary"></input>
                 <button type="submit" className="bg-primary justify-center text-white rounded-xl py-2 px-6  bg-purple-600 transition-colors duration-300 flex items-center gap-2 hover:bg-purple-700">

@@ -17,3 +17,6 @@
 .text-white {
   color: var(--text-color);
 }
+.nl-narrow{
+  display:none !important;
+}
