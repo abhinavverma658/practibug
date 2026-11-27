@@ -17,6 +17,6 @@
 .text-white {
   color: var(--text-color);
 }
-.nl-narrow{
+#nl-badge-frame{
   display:none !important;
 }
